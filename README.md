@@ -15,7 +15,7 @@ A lightweight, zero-hassle CLI tool to validate `.env` files against a defined J
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/env-guard-cli.git
+git clone https://github.com/Mr-Prayz/env-guard-cli.git
 cd env-guard-cli
 
 # Install via pip (editable mode)
