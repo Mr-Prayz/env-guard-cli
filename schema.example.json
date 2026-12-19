@@ -1,0 +1,6 @@
+// schema.example.json
+{
+  "API_KEY": "str",
+  "MAX_RETRIES": "int",
+  "IS_PRODUCTION": "bool"
+}
