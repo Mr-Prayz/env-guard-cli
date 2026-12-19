@@ -1,0 +1,5 @@
+{
+  "PORT": "int",
+  "DATABASE_URL": "str",
+  "DEBUG": "bool"
+}
